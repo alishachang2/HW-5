@@ -56,7 +56,12 @@
 </div>
 {% endblock %}
 
-{% block scripts %}
-    <!--log_sales.js-->
+{% block script %}
+  <script>
+    const sales = JSON.parse(`{{ sales|tojson }}`);
+    console.log(sales)
+    const clients = JSON.parse('{{ clients|tojson }}')
+  </script>
+      <!--log_sales.js-->
     <script src="{{ url_for('static', filename='log_sales.js') }}"></script>
 {% endblock %}
