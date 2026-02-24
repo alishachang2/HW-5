@@ -1,0 +1,62 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<div class="container mt-4" style="cursor: auto;">
+
+  <h1>Columbia Paper Products, Inc.</h1>
+
+  <div class="row">
+    <div class="col-5">
+      <input id="client" placeholder="Client name" class="ui-autocomplete-input" autocomplete="off">
+      <div id="clientWarn" class="warn"></div>
+    </div>
+
+    <div class="col-3">
+      <input id="reams" placeholder="Number of reams" maxlength="4">
+      <div id="reamsWarn" class="warn"></div>
+    </div>
+
+    <div class="col-2">
+      <button id="submitBtn">Submit</button>
+    </div>
+  </div>
+
+  <div id="trash" class="ui-droppable">Drag row here to delete</div>
+
+  <div class="row header">
+    <div class="col-4">Salesperson</div>
+    <div class="col-4">Client</div>
+    <div class="col-2">Reams</div>
+    <div class="col-2">Action</div>
+  </div>
+
+  <div id="salesList"><div class="row saleRow ui-draggable ui-draggable-handle">
+        <div class="col-4">James D. Halpert</div>
+        <div class="col-4">Shake Shack</div>
+        <div class="col-2">100</div>
+        <div class="col-2">
+          <button class="deleteBtn">Delete</button>
+        </div>
+      </div><div class="row saleRow ui-draggable ui-draggable-handle">
+        <div class="col-4">Stanley Hudson</div>
+        <div class="col-4">Toast</div>
+        <div class="col-2">400</div>
+        <div class="col-2">
+          <button class="deleteBtn">Delete</button>
+        </div>
+      </div><div class="row saleRow ui-draggable ui-draggable-handle">
+        <div class="col-4">Michael G. Scott</div>
+        <div class="col-4">Computer Science Department</div>
+        <div class="col-2">1000</div>
+        <div class="col-2">
+          <button class="deleteBtn">Delete</button>
+        </div>
+      </div></div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+    <!--log_sales.js-->
+    <script src="{{ url_for('static', filename='log_sales.js') }}"></script>
+{% endblock %}

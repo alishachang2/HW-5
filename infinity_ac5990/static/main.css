@@ -1,0 +1,41 @@
+input {
+  width: 100%;
+  padding: 5px;
+}
+
+button {
+  padding: 5px 10px;
+}
+
+.header {
+  font-weight: bold;
+  margin-top: 20px;
+  border-bottom: 1px solid black;
+  padding-bottom: 5px;
+}
+
+.saleRow {
+  padding: 8px 0;
+  border-bottom: 1px solid #ccc;
+}
+
+.saleRow:hover {
+  background-color: lightyellow;
+  cursor: move;
+}
+
+#trash {
+  margin: 20px 0;
+  padding: 10px;
+  border: 2px dashed black;
+  width: 300px;
+}
+
+.trashHover {
+  background-color: yellow;
+}
+
+.warn {
+  color: red;
+  font-size: 12px;
+}
